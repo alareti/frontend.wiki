@@ -1,3 +1,4 @@
+An article describing a governmental entity in Astralys should aim to incorporate the following elements:
 - Broad overview of its nature and role in Astralys
 - An outline of its history
     - Ancient forerunners
