@@ -1,0 +1,45 @@
+- Broad overview of its nature and role in Astralys
+- An outline of its history
+    - Ancient forerunners
+    - Post-shift dynamics
+    - Path to the present
+- An outline of its territorial geography
+    - Situation within Astralys
+    - Astral landscape
+    - Biodiversity, or lack thereof
+    - Forerunner zones
+- Relationship with the Astral Tide
+    - Regulations
+    - Technotide items
+    - Tidebinders
+    - Institutions
+    - Controversies
+- Overview of its essential governmental & political institutions
+    - Nature of governance
+    - Fundamental institutions
+    - Political organization & subdivisions
+    - Foreign relations
+    - Military & peacekeeping
+    - Law enforcement
+    - Transfer of power
+- Overview of its economy
+    - Nature of its economy
+    - Conventional and astral science, technology, energy, and artifacts
+    - Conventional and astral transportation / infrastructure
+- Overview of its demographics
+    - Species
+    - Language
+    - Immigration
+    - Tidal views / religions
+    - Urbanization
+    - Health
+- Overview of the cultural and societal aspects
+    - Identity
+    - Mass media
+    - Literature and visual arts
+    - Cinema and theater
+    - Music
+    - Cuisine
+    - Sports
+- Conclusion
+
