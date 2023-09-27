@@ -1,0 +1,38 @@
+An article describing a sentient-species-like entity in Astralys should aim to incorporate the following elements:
+- Introduction
+    - Nature or essence
+    - Typical role(s) in Astralys
+- History
+    - Time from before the Astral Shift
+    - Adaptation post-Shift
+    - Path to Modernity
+- Habitat and Population
+    - Ideal astral and conventional conditions
+    - Adaptation to other conditions
+    - Dispersion over the galaxy
+    - Population dynamics
+- Biology
+    - Relevant anatomy and physiology
+    - Dependency on or proclivity to the Astral Tide
+    - Life cycle(s)
+    - Diet
+    - Variation (sub-species, races, etc.)
+- Psychology
+    - Unconscious thought and unconscious connection to the Tide
+    - Conscious thought and subconscious perception
+    - Motivation and emotion
+    - Love, Bonding, and Sexuality
+- Culture
+    - Language(s)
+    - Arts
+    - Tools and Technology
+    - Religion and Spirituality
+    - Science and Philosophy
+- Society
+    - Individuals social roles for  (e.g. caste system, gender roles, etc.)
+    - Social "group" dynamics (e.g. ethnic or race groups)
+    - Relation to the astral
+    - Government and politics
+    - Trade and economics
+    - Conflict and war
+- Conclusion
